@@ -1,0 +1,70 @@
+{"event": "session", "mode": "robot", "camera": true, "vlm_model": "qwen2.5vl:3b", "speech": true, "motion": true, "auto_gestures": true}
+{"event": "initial_pose", "result": "completed"}
+{"event": "state", "previous": "IDLE", "state": "INTRO", "round": 1, "stream": "metal, glass, plastic, and cartons recycling"}
+{"event": "state", "previous": "INTRO", "state": "PROMPT", "round": 1, "stream": "metal, glass, plastic, and cartons recycling"}
+{"event": "state", "previous": "PROMPT", "state": "WAIT_FOR_OBJECT", "round": 1, "stream": "metal, glass, plastic, and cartons recycling"}
+{"event": "state", "previous": "WAIT_FOR_OBJECT", "state": "IDLE", "round": null, "stream": null}
+{"event": "speech", "result": "cancelled"}
+{"event": "speech", "result": "cancelled"}
+{"event": "initial_pose", "result": "completed"}
+{"event": "state", "previous": "IDLE", "state": "INTRO", "round": 1, "stream": "metal, glass, plastic, and cartons recycling"}
+{"event": "state", "previous": "INTRO", "state": "PROMPT", "round": 1, "stream": "metal, glass, plastic, and cartons recycling"}
+{"event": "state", "previous": "PROMPT", "state": "WAIT_FOR_OBJECT", "round": 1, "stream": "metal, glass, plastic, and cartons recycling"}
+{"event": "speech", "result": "playback_requested"}
+{"event": "speech", "result": "playback_requested"}
+{"event": "state", "previous": "WAIT_FOR_OBJECT", "state": "CLASSIFY", "round": 1, "stream": "metal, glass, plastic, and cartons recycling"}
+{"event": "vision_review", "action": "accept", "round": 1, "attempt": 1, "model_label": "bottle", "model_category": "containers_recycling", "model_reason": "clear", "inference_seconds": 9.809}
+{"event": "prediction", "round": 1, "stream": "metal, glass, plastic, and cartons recycling", "label": "bottle", "source": "camera", "attempt": 1, "reason": "clear", "category": "containers_recycling", "inference_seconds": 9.809}
+{"event": "state", "previous": "CLASSIFY", "state": "FEEDBACK", "round": 1, "stream": "metal, glass, plastic, and cartons recycling"}
+{"event": "scoring", "round": 1, "attempt": 1, "source": "camera", "correct": true, "point_awarded": true}
+{"event": "feedback_dialogue", "round": 1, "attempt": 1, "source": "vlm"}
+{"event": "state", "previous": "FEEDBACK", "state": "SORT", "round": 1, "stream": "metal, glass, plastic, and cartons recycling"}
+{"event": "state", "previous": "SORT", "state": "NEXT", "round": 1, "stream": "metal, glass, plastic, and cartons recycling"}
+{"event": "state", "previous": "NEXT", "state": "PROMPT", "round": 2, "stream": "paper and cardboard recycling"}
+{"event": "state", "previous": "PROMPT", "state": "WAIT_FOR_OBJECT", "round": 2, "stream": "paper and cardboard recycling"}
+{"event": "speech", "result": "playback_requested"}
+{"event": "gesture", "result": "completed", "correct": true, "sign": "green-check"}
+{"event": "speech", "result": "playback_requested"}
+{"event": "speech", "result": "playback_requested"}
+{"event": "state", "previous": "WAIT_FOR_OBJECT", "state": "CLASSIFY", "round": 2, "stream": "paper and cardboard recycling"}
+{"event": "vision_review", "action": "accept", "round": 2, "attempt": 1, "model_label": "cardboard", "model_category": "paper_recycling", "model_reason": "clear", "inference_seconds": 6.834}
+{"event": "prediction", "round": 2, "stream": "paper and cardboard recycling", "label": "cardboard", "source": "camera", "attempt": 1, "reason": "clear", "category": "paper_recycling", "inference_seconds": 6.834}
+{"event": "state", "previous": "CLASSIFY", "state": "FEEDBACK", "round": 2, "stream": "paper and cardboard recycling"}
+{"event": "scoring", "round": 2, "attempt": 1, "source": "camera", "correct": true, "point_awarded": true}
+{"event": "feedback_dialogue", "round": 2, "attempt": 1, "source": "vlm"}
+{"event": "state", "previous": "FEEDBACK", "state": "SORT", "round": 2, "stream": "paper and cardboard recycling"}
+{"event": "state", "previous": "SORT", "state": "NEXT", "round": 2, "stream": "paper and cardboard recycling"}
+{"event": "state", "previous": "NEXT", "state": "PROMPT", "round": 3, "stream": "compost"}
+{"event": "state", "previous": "PROMPT", "state": "WAIT_FOR_OBJECT", "round": 3, "stream": "compost"}
+{"event": "speech", "result": "playback_requested"}
+{"event": "gesture", "result": "completed", "correct": true, "sign": "green-check"}
+{"event": "speech", "result": "playback_requested"}
+{"event": "speech", "result": "playback_requested"}
+{"event": "state", "previous": "WAIT_FOR_OBJECT", "state": "CLASSIFY", "round": 3, "stream": "compost"}
+{"event": "vision_review", "action": "accept", "round": 3, "attempt": 1, "model_label": "leaves", "model_category": "compost", "model_reason": "clear", "inference_seconds": 6.79}
+{"event": "prediction", "round": 3, "stream": "compost", "label": "leaves", "source": "camera", "attempt": 1, "reason": "clear", "category": "compost", "inference_seconds": 6.79}
+{"event": "state", "previous": "CLASSIFY", "state": "FEEDBACK", "round": 3, "stream": "compost"}
+{"event": "scoring", "round": 3, "attempt": 1, "source": "camera", "correct": true, "point_awarded": true}
+{"event": "feedback_dialogue", "round": 3, "attempt": 1, "source": "vlm"}
+{"event": "state", "previous": "FEEDBACK", "state": "SORT", "round": 3, "stream": "compost"}
+{"event": "state", "previous": "SORT", "state": "NEXT", "round": 3, "stream": "compost"}
+{"event": "state", "previous": "NEXT", "state": "PROMPT", "round": 4, "stream": "trash"}
+{"event": "state", "previous": "PROMPT", "state": "WAIT_FOR_OBJECT", "round": 4, "stream": "trash"}
+{"event": "speech", "result": "playback_requested"}
+{"event": "gesture", "result": "error", "error": "TimeoutError", "correct": true, "sign": "green-check"}
+{"event": "speech", "result": "playback_requested"}
+{"event": "speech", "result": "playback_requested"}
+{"event": "state", "previous": "WAIT_FOR_OBJECT", "state": "CLASSIFY", "round": 4, "stream": "trash"}
+{"event": "vision_review", "action": "override", "round": 4, "attempt": 1, "model_label": "bottle", "model_category": "containers_recycling", "model_reason": "clear", "inference_seconds": 6.809}
+{"event": "prediction", "round": 4, "stream": "trash", "label": "tissue", "source": "manual", "attempt": 1, "reason": null, "category": "trash"}
+{"event": "state", "previous": "CLASSIFY", "state": "FEEDBACK", "round": 4, "stream": "trash"}
+{"event": "scoring", "round": 4, "attempt": 1, "source": "manual", "correct": true, "point_awarded": true}
+{"event": "feedback_dialogue", "round": 4, "attempt": 1, "source": "vlm"}
+{"event": "state", "previous": "FEEDBACK", "state": "SORT", "round": 4, "stream": "trash"}
+{"event": "state", "previous": "SORT", "state": "NEXT", "round": 4, "stream": "trash"}
+{"event": "state", "previous": "NEXT", "state": "END", "round": 4, "stream": "trash"}
+{"event": "complete", "score": 4, "victory": true}
+{"event": "speech", "result": "playback_requested"}
+{"event": "gesture", "result": "error", "error": "RuntimeError", "correct": true, "sign": "green-check"}
+{"event": "speech", "result": "cancelled"}
+{"event": "speech", "result": "cancelled"}

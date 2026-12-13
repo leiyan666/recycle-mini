@@ -1,0 +1,6 @@
+{
+  "neutral": [-2.793, 2.793],
+  "correct": [-0.400, 2.793],
+  "incorrect": [-2.793, 0.400],
+  "long_travel": true
+}
